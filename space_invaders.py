@@ -22,6 +22,7 @@ WHITE = (255, 255, 255)
 GREEN = (0, 220, 0)
 RED = (230, 50, 50)
 YELLOW = (250, 220, 0)
+BLUE = (50, 50, 230)
 
 # Gameplay settings (tweak these to change the difficulty)
 PLAYER_SPEED = 6
@@ -55,7 +56,7 @@ class Player:
         return pygame.Rect(self.rect.centerx - 2, self.rect.top - 12, 4, 12)
 
     def draw(self, screen):
-        pygame.draw.rect(screen, GREEN, self.rect)
+        pygame.draw.rect(screen, BLUE, self.rect)
         turret = pygame.Rect(0, 0, 8, 10)
         turret.midbottom = self.rect.midtop
         pygame.draw.rect(screen, GREEN, turret)
