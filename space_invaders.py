@@ -59,7 +59,7 @@ class Player:
         pygame.draw.rect(screen, BLUE, self.rect)
         turret = pygame.Rect(0, 0, 8, 10)
         turret.midbottom = self.rect.midtop
-        pygame.draw.rect(screen, GREEN, turret)
+        pygame.draw.rect(screen, YELLOW, turret)
 
 
 class Enemy:
